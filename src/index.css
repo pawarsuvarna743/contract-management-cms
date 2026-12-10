@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --c-primary: 79 70 229; --c-on-primary: 255 255 255; --c-primary-hover: 67 56 202;
+  --c-primary-subtle: 238 242 255; --c-on-primary-subtle: 55 48 163; --c-link: 79 70 229;
+  --c-surface: 248 250 252; --c-on-surface: 15 23 42; --c-surface-card: 255 255 255; --c-on-surface-card: 15 23 42;
+  --c-surface-muted: 241 245 249; --c-on-surface-muted: 71 85 105; --c-text-secondary: 100 116 139; --c-text-muted: 148 163 184;
+  --c-border: 226 232 240; --c-border-strong: 203 213 225;
+  --c-success: 22 163 74; --c-success-subtle: 220 252 231; --c-on-success-subtle: 22 101 52;
+  --c-warning: 217 119 6; --c-warning-subtle: 254 243 199; --c-on-warning-subtle: 146 64 14;
+  --c-error: 220 38 38; --c-on-error: 255 255 255; --c-error-subtle: 254 226 226; --c-on-error-subtle: 153 27 27;
+  --c-info: 2 132 199; --c-info-subtle: 224 242 254; --c-on-info-subtle: 7 89 133;
+  color-scheme: light;
+}
+.dark {
+  --c-primary: 79 70 229; --c-on-primary: 255 255 255; --c-primary-hover: 99 102 241;
+  --c-primary-subtle: 39 37 99; --c-on-primary-subtle: 199 210 254; --c-link: 165 180 252;
+  --c-surface: 9 13 24; --c-on-surface: 241 245 249; --c-surface-card: 17 24 39; --c-on-surface-card: 241 245 249;
+  --c-surface-muted: 30 41 59; --c-on-surface-muted: 203 213 225; --c-text-secondary: 148 163 184; --c-text-muted: 100 116 139;
+  --c-border: 38 50 70; --c-border-strong: 71 85 105;
+  --c-success: 34 197 94; --c-success-subtle: 20 56 38; --c-on-success-subtle: 134 239 172;
+  --c-warning: 245 158 11; --c-warning-subtle: 69 47 10; --c-on-warning-subtle: 252 211 77;
+  --c-error: 239 68 68; --c-on-error: 255 255 255; --c-error-subtle: 72 22 22; --c-on-error-subtle: 252 165 165;
+  --c-info: 56 189 248; --c-info-subtle: 12 56 84; --c-on-info-subtle: 125 211 252;
+  color-scheme: dark;
+}
+
+.material-symbols-outlined {
+  display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box;
+  overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; user-select: none;
+}
+body { transition: background-color 120ms ease-out, color 120ms ease-out; }
+:focus-visible { outline: 2px solid rgb(var(--c-primary)); outline-offset: 2px; }
+@keyframes surface-in { from { opacity: 0; transform: translateY(6px) scale(.98);} to { opacity: 1; transform: none; } }
+.animate-surface { animation: surface-in 180ms cubic-bezier(0.16, 1, 0.3, 1); }
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-thumb { background: rgb(var(--c-border-strong)); border-radius: 8px; border: 2px solid transparent; background-clip: content-box; }
